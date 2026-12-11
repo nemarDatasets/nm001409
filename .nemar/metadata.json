@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "ERP evidence of embodiment of action-verbs at lexical stages in L1 and L2",
+  "description": "This dataset contains BIDS-formatted EEG recordings (58 recordings; 29 subject labels) from participants performing tasks designed to probe the embodiment of action verbs at lexical processing stages in a first language (L1) and a second language (L2). Event-related potentials were recorded with a Biosemi system at 1024 Hz across two task blocks. The data accompany the Brain Sciences article by Britz, Collaud, Jost, Sato, Bugnon, Mouthon and Annoni on motor grounding of action-verb semantics; Collaud, Jost, Sato and Bugnon are article co-authors and are not listed as creators of the Zenodo data deposit.",
+  "methods_description": "EEG was recorded in BDF format with a Biosemi system at a 1024 Hz sampling rate across two task blocks (embodimentbloc1 and embodimentbloc2). Files were converted to BIDS without altering the signal values. Only header date, patient and recording fields were anonymised. The participant count (29) is inferred from subject labels in upstream file and folder names. Ethics: the study was approved by the Institutional Ethics Committee of CER-VD (no 2016-02010, 7 January 2017), in accordance with the Declaration of Helsinki.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Mouthon, Michaël": {
       "orcid": "0000-0002-2557-4102",
@@ -27,6 +32,31 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "event-related potentials"
+    },
+    {
+      "term": "embodied semantics"
+    },
+    {
+      "term": "action verbs"
+    },
+    {
+      "term": "second language"
+    },
+    {
+      "term": "motor cortex"
+    },
+    {
+      "term": "Multilingualism",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019303"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.13790279",
@@ -42,16 +72,18 @@
       "identifier": "https://nemar.org/dataset/nm001409",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.3390/brainsci14111056",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "ERP evidence of embodiment of action-verbs at lexical stages in L1 and L2",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "15.69 GB (60 files)"
   ],
@@ -63,27 +95,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "This dataset contains EEG recordings from 29 subject labels (the upstream record states no participant count) performing an event-related potential (ERP) task on action-verb processing in a first language (L1) and a second language (L2). It supports the investigation of embodiment of action verbs at lexical processing stages. Data were recorded with a Biosemi system at 1024 Hz across two task blocks and are organized in BIDS format. The data accompany the article by Britz J., Collaud E., Jost L., Sato S., Bugnon A., Mouthon M. and Annoni JM., 'ERP evidence of embodiment of action-verbs at lexical stages in L1 and L2', Brain Sciences, 2024.",
-  "methods_description": "EEG was recorded with a Biosemi system at a sampling rate of 1024 Hz in BDF format across two task blocks (embodimentbloc1 and embodimentbloc2). The recordings were converted to BIDS without filtering or resampling.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "event-related potentials"
-    },
-    {
-      "term": "embodied cognition"
-    },
-    {
-      "term": "action verbs"
-    },
-    {
-      "term": "bilingualism"
-    },
-    {
-      "term": "lexical processing"
-    }
-  ],
-  "source_hash": "a37329f8c6685af88f36c9482fded3068c945134c9de6861079948d12971b7c2"
+  "source_hash": "4dc9a3fa58da7b4c343dd992bca6527739959921ebfe0da65d5c3e86899c4f9e"
 }
