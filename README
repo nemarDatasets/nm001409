@@ -27,11 +27,6 @@ Files of the upstream record that are not recordings are not part of this deposi
 
 Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 1024.0 Hz.
 
-## Licence and ethics status (2026-12-11)
-
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- No ethics statement was found in the source record or its publication, so `EthicsApprovals` is not set for this dataset.
-
 ## At a glance
 
 - 29 participant(s); 58 EEG recording(s); task(s): embodimentbloc1, embodimentbloc2; device (sidecar): Biosemi; sampling 1024.0 Hz (conversion is signal-preserving; details in Conversion above).
