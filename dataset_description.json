@@ -1,0 +1,23 @@
+{
+  "Name": "ERP evidence of embodiment of action-verbs at lexical stages in L1 and L2",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Mouthon, Michaël",
+    "Britz, Juliane",
+    "annoni, jean-marie"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.13790279",
+      "URL": "https://zenodo.org/records/13790279",
+      "Version": "1.0"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://zenodo.org/records/13790279"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
