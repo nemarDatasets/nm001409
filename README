@@ -37,5 +37,4 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering 
 - 29 participant(s); 58 EEG recording(s); task(s): embodimentbloc1, embodimentbloc2; device (sidecar): Biosemi; sampling 1024.0 Hz (conversion is signal-preserving; details in Conversion above).
 
 ## Ethics
-
-No ethics statement was found in the source record or its publication. `EthicsApprovals` is therefore not set in `dataset_description.json`.
+This study was conducted in accordance with the Declaration of Helsinki and approved by the Institutional Ethics Committee of CER-VD no 2016-02010 on 7 January 2017. (Companion publication: `https://doi.org/10.3390/brainsci14111056`.)
