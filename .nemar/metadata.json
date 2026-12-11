@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "ERP evidence of embodiment of action-verbs at lexical stages in L1 and L2",
-  "description": "This dataset contains BIDS-formatted EEG recordings (58 recordings; 29 subject labels) from participants performing tasks designed to probe the embodiment of action verbs at lexical processing stages in a first language (L1) and a second language (L2). Event-related potentials were recorded with a Biosemi system at 1024 Hz across two task blocks. The data accompany the Brain Sciences article by Britz, Collaud, Jost, Sato, Bugnon, Mouthon and Annoni on motor grounding of action-verb semantics; Collaud, Jost, Sato and Bugnon are article co-authors and are not listed as creators of the Zenodo data deposit.",
-  "methods_description": "EEG was recorded in BDF format with a Biosemi system at a 1024 Hz sampling rate across two task blocks (embodimentbloc1 and embodimentbloc2). Files were converted to BIDS without altering the signal values. Only header date, patient and recording fields were anonymised. The participant count (29) is inferred from subject labels in upstream file and folder names. Ethics: the study was approved by the Institutional Ethics Committee of CER-VD (no 2016-02010, 7 January 2017), in accordance with the Declaration of Helsinki.",
+  "description": "EEG dataset of event-related potentials examining the embodiment of action verbs at lexical processing stages in a first (L1) and second language (L2). It contains 58 BioSemi BDF recordings from 29 participants across two task blocks, sampled at 1024 Hz. The data are a signal-preserving BIDS conversion of the original Zenodo release.",
+  "methods_description": "EEG was recorded with a BioSemi system at 1024 Hz during two task blocks (embodimentbloc1, embodimentbloc2). Files were converted to BIDS without filtering, resampling, or channel removal; only header date, patient and recording fields were anonymised.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -40,7 +40,7 @@
       "term": "event-related potentials"
     },
     {
-      "term": "embodied semantics"
+      "term": "embodied cognition"
     },
     {
       "term": "action verbs"
@@ -49,7 +49,7 @@
       "term": "second language"
     },
     {
-      "term": "motor cortex"
+      "term": "lexical processing"
     },
     {
       "term": "Multilingualism",
@@ -95,5 +95,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "4dc9a3fa58da7b4c343dd992bca6527739959921ebfe0da65d5c3e86899c4f9e"
+  "source_hash": "b00fe7e5e1de8223d132f8e0576b6197d722596b7f0d412f268cece4e6c529d1"
 }
