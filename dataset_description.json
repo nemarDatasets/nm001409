@@ -4,7 +4,7 @@
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Mouthon, Michaël",
+    "Mouthon, Micha\u00ebl",
     "Britz, Juliane",
     "annoni, jean-marie"
   ],
@@ -19,7 +19,7 @@
     "https://zenodo.org/records/13790279",
     "https://doi.org/10.3390/brainsci14111056"
   ],
-  "Version": "1.0.4",
+  "Version": "1.0.5",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "EthicsApprovals": [
     "This study was conducted in accordance with the Declaration of Helsinki and approved by the Institutional Ethics Committee of CER-VD no 2016-02010 on 7 January 2017."
