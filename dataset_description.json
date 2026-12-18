@@ -4,7 +4,7 @@
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Mouthon, Micha\u00ebl",
+    "Mouthon, Michaël",
     "Britz, Juliane",
     "annoni, jean-marie"
   ],
@@ -23,5 +23,6 @@
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "EthicsApprovals": [
     "This study was conducted in accordance with the Declaration of Helsinki and approved by the Institutional Ethics Committee of CER-VD no 2016-02010 on 7 January 2017."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001409"
 }
