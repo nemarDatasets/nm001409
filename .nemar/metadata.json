@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "ERP evidence of embodiment of action-verbs at lexical stages in L1 and L2",
-  "description": "EEG dataset of event-related potentials examining the embodiment of action verbs at lexical processing stages in a first (L1) and second language (L2). It contains 58 BioSemi BDF recordings from 29 participants across two task blocks, sampled at 1024 Hz. The data are a signal-preserving BIDS conversion of the Zenodo release (creators: Mouthon, Britz, Annoni) accompanying the Brain Sciences article 'Embodied Semantics: Early Simultaneous Motor Grounding in First and Second Languages' (Britz, Collaud, Jost, Sato, Bugnon, Mouthon, Annoni; 2024). The article's co-authors Collaud, Jost, Sato and Bugnon are not listed as creators of the Zenodo data record.",
-  "methods_description": "EEG was recorded with a BioSemi system at 1024 Hz during two task blocks (embodimentbloc1 and embodimentbloc2). BDF files were copied unmodified into BIDS, with only header date, patient and recording fields anonymised.",
+  "description": "EEG dataset of event-related potentials examining the embodiment of action verbs at lexical processing stages in first (L1) and second (L2) languages. It contains 58 BDF recordings from 29 subject labels across two task blocks, recorded with a Biosemi system at 1024 Hz. The data are a signal-preserving BIDS conversion of the original Zenodo release (authored by Mouthon, Britz and Annoni). The related Brain Sciences article on motor grounding in L1 and L2 has additional co-authors (Collaud, Jost, Sato, Bugnon) who are not listed as creators of the Zenodo data record.",
+  "methods_description": "EEG was recorded with a Biosemi system at a sampling rate of 1024 Hz during two task blocks (embodimentbloc1, embodimentbloc2). BDF files were copied unmodified into BIDS, with only header date, patient and recording fields anonymised.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -46,25 +46,10 @@
       "term": "action verbs"
     },
     {
-      "term": "bilingualism"
-    },
-    {
       "term": "second language"
     },
     {
-      "term": "Language",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007802"
-    },
-    {
-      "term": "Multilingualism",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D057445"
-    },
-    {
-      "term": "Semantics",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012660"
+      "term": "motor grounding"
     }
   ],
   "related_identifiers": [
@@ -105,5 +90,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "a29a0f43d238fe16f0bf2f1b71383be6764a7e4f1d4ecfb569f97303e19567cc"
+  "source_hash": "13a42dccf837cd5ec3b5ae2f5cc72c95a6d31decdd64de12baedc581b535449a"
 }
